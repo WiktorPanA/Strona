@@ -1,23 +1,23 @@
-/* WIKTOM VIBRANT PALETTE DESIGN SYSTEM */
+/* WIKTOM EXACT PALETTE DESIGN SYSTEM (NATURAL / ORIGINAL) */
 :root {
-    --c-green: #568203;       /* Podbite nasycenie zieleni */
-    --c-sand: #E5BE9E;        /* Podbite nasycenie piaskowego/beżu */
-    --c-ice: #E3F2FD;         /* Bardziej świetlisty, jasny błękit */
-    --c-blue: #5C9CE6;        /* Mocny, żywy błękit */
-    --c-purple: #6C5CE7;      /* Żywy, energiczny fiolet (Electric Purple) */
+    --c-green: #436206;       /* #436206 - Głęboka zieleń z palety */
+    --c-sand: #D0AE89;        /* #D0AE89 - Piaskowy / Beżowy */
+    --c-ice: #D8E8EE;         /* #D8E8EE - Jasny lodowy błękit */
+    --c-blue: #89B3DD;        /* #89B3DD - Błękit / Niebieski */
+    --c-purple: #54478F;      /* #54478F - Fiolet / Indio */
 
     --primary: var(--c-purple);
     --accent: var(--c-green);
     
     --text-main: #1e293b;
     --text-light: #475569;
-    --bg-body: #F0F4F8;
+    --bg-body: #F4F8FA;
     --bg-card: #FFFFFF;
-    --border-color: #CBE4F9;
+    --border-color: #D8E8EE;
     
-    --shadow-sm: 0 4px 15px rgba(108, 92, 231, 0.1);
-    --shadow-md: 0 12px 30px rgba(108, 92, 231, 0.15);
-    --shadow-lg: 0 20px 40px rgba(108, 92, 231, 0.22);
+    --shadow-sm: 0 4px 12px rgba(84, 71, 143, 0.08);
+    --shadow-md: 0 12px 30px rgba(84, 71, 143, 0.12);
+    --shadow-lg: 0 20px 40px rgba(84, 71, 143, 0.18);
     --radius-sharp: 4px;       /* Ostre krawędzie */
 }
 
@@ -109,18 +109,18 @@ header {
     font-weight: 700;
     font-size: 1rem;
     transition: all 0.25s ease;
-    box-shadow: 0 4px 15px rgba(86, 130, 3, 0.3);
+    box-shadow: 0 4px 15px rgba(67, 98, 6, 0.25);
 }
 
 .btn-contact-top:hover {
-    background-color: #456802;
+    background-color: #344d04;
     transform: translateY(-2px);
-    box-shadow: 0 6px 20px rgba(86, 130, 3, 0.45);
+    box-shadow: 0 6px 20px rgba(67, 98, 6, 0.35);
 }
 
 /* --- HERO SECTION --- */
 .hero {
-    background: linear-gradient(135deg, var(--c-purple) 0%, #4838D1 100%);
+    background: linear-gradient(135deg, var(--c-purple) 0%, #3b3166 100%);
     color: white;
     padding: 110px 0 130px 0;
     text-align: center;
@@ -154,7 +154,7 @@ header {
     font-size: 1.2rem;
     max-width: 750px;
     margin: 0 auto 40px auto;
-    color: #E0E7FF;
+    color: var(--c-ice);
     font-weight: 400;
 }
 
@@ -177,26 +177,26 @@ header {
     font-weight: 700;
     padding: 18px 38px;
     border-radius: var(--radius-sharp);
-    box-shadow: 0 6px 20px rgba(86, 130, 3, 0.35);
+    box-shadow: 0 6px 20px rgba(67, 98, 6, 0.3);
     transition: all 0.25s ease;
 }
 
 .phone-cta:hover, .email-cta:hover {
-    background-color: #456802;
+    background-color: #344d04;
     transform: translateY(-3px);
-    box-shadow: 0 8px 25px rgba(86, 130, 3, 0.5);
+    box-shadow: 0 8px 25px rgba(67, 98, 6, 0.45);
     color: white;
 }
 
 .email-cta {
-    background-color: rgba(92, 156, 230, 0.25);
+    background-color: rgba(137, 179, 221, 0.25);
     border: 1px solid var(--c-blue);
     color: white;
     box-shadow: none;
 }
 
 .email-cta:hover {
-    background-color: rgba(92, 156, 230, 0.4);
+    background-color: rgba(137, 179, 221, 0.4);
 }
 
 /* --- COURSES SECTION --- */
@@ -382,7 +382,7 @@ header {
 
 /* --- FOOTER --- */
 footer {
-    background: linear-gradient(135deg, var(--c-purple) 0%, #3023AE 100%);
+    background: linear-gradient(135deg, var(--c-purple) 0%, #292247 100%);
     color: white;
     padding: 90px 0 40px 0;
     text-align: center;
@@ -403,7 +403,7 @@ footer {
 .footer-content p {
     max-width: 650px;
     margin: 0 auto 35px auto;
-    color: #E0E7FF;
+    color: var(--c-ice);
     font-size: 1.1rem;
 }
 
@@ -418,8 +418,8 @@ footer {
 }
 
 .contact-box {
-    background: rgba(92, 156, 230, 0.12);
-    border: 1px solid rgba(92, 156, 230, 0.3);
+    background: rgba(137, 179, 221, 0.1);
+    border: 1px solid rgba(137, 179, 221, 0.25);
     padding: 30px;
     border-radius: var(--radius-sharp);
     transition: transform 0.2s ease, background 0.2s ease;
@@ -427,7 +427,7 @@ footer {
 
 .contact-box:hover {
     transform: translateY(-4px);
-    background: rgba(92, 156, 230, 0.2);
+    background: rgba(137, 179, 221, 0.18);
 }
 
 .contact-box strong {
@@ -452,9 +452,9 @@ footer {
 
 .footer-note {
     font-size: 1rem;
-    color: #E0E7FF;
+    color: var(--c-ice);
     margin-top: 40px;
-    border-top: 1px solid rgba(92, 156, 230, 0.3);
+    border-top: 1px solid rgba(137, 179, 221, 0.25);
     padding-top: 30px;
     width: 100%;
 }
@@ -532,7 +532,7 @@ footer {
 }
 
 .cta-box-inline {
-    background: linear-gradient(135deg, var(--c-purple) 0%, #4838D1 100%);
+    background: linear-gradient(135deg, var(--c-purple) 0%, #3b3166 100%);
     color: white;
     padding: 45px;
     border-radius: var(--radius-sharp);
@@ -547,7 +547,7 @@ footer {
 }
 
 .cta-box-inline p {
-    color: #E0E7FF;
+    color: var(--c-ice);
     margin-bottom: 24px;
 }
 
