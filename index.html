@@ -3,10 +3,45 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>WIKTOM - Organizujemy Kursy | Wózki, Maszyny Budowlane, Prawo Jazdy</title>
+    <title>WIKTOM Ośrodek Szkoleniowy | Kursy Zawodowe, Wózki Widłowe, Prawo Jazdy Lubliniec</title>
+    <meta name="description" content="Profesjonalne kursy zawodowe, prawo jazdy kat. B, C, CE, T, wózki widłowe (Manitou), maszyny budowlane, żurawie, HDS oraz szkolenia dla kierowców w Lublińcu. Zdobądź uprawnienia!">
+    <meta name="keywords" content="Wiktom, kursy zawodowe Lubliniec, wózki widłowe Lubliniec, prawo jazdy kat B C CE T, maszyny budowlane, żurawie HDS, zwyżki, szkolenia kierowców, tachografy">
+    <meta name="author" content="WIKTOM Ośrodek Szkoleniowy">
+    <link rel="canonical" href="https://wiktom.pl/">
+
+    <!-- Open Graph / Social Media -->
+    <meta property="og:title" content="WIKTOM Ośrodek Szkoleniowy | Kursy Zawodowe i Prawo Jazdy Lubliniec">
+    <meta property="og:description" content="Zdobądź pewne uprawnienia zawodowe. Wózki widłowe, maszyny budowlane, prawo jazdy kat. B, C, CE, T, żurawie HDS, szkolenia dla kierowców.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://wiktom.pl/">
+    <meta property="og:locale" content="pl_PL">
+
+    <!-- Schema.org Structured Data for Local Business & Educational Organization -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "EducationalOrganization",
+      "name": "WIKTOM Ośrodek Szkoleniowy",
+      "url": "https://wiktom.pl/",
+      "logo": "https://wiktom.pl/public/media/favicon.svg",
+      "description": "Profesjonalne kursy zawodowe, wózki widłowe, maszyny budowlane, żurawie, podesty ruchome oraz prawo jazdy kat. B, C, CE, T w Lublińcu.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Zwycięstwa 5",
+        "addressLocality": "Lubliniec",
+        "postalCode": "42-700",
+        "addressCountry": "PL"
+      },
+      "telephone": "+48514182313",
+      "email": "kursy@wiktom.pl",
+      "areaServed": "Polska",
+      "priceRange": "$$"
+    }
+    </script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="icon" href="public/media/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="src/styles.css">
     <script src="src/script.js" defer></script>
@@ -16,9 +51,14 @@
     <!-- Nawigacja -->
     <header>
         <div class="container header-flex">
-            <div class="logo">
+            <a href="#" class="logo" aria-label="WIKTOM Strona Główna">
                 <span class="wik">WIK</span><span class="tom">TOM</span>
-            </div>
+            </a>
+            <nav class="nav-links">
+                <a href="#oferta">Oferta</a>
+                <a href="#o-nas">O nas</a>
+                <a href="#kontakt">Kontakt</a>
+            </nav>
             <a href="tel:514182313" class="btn-contact-top">Zadzwoń teraz</a>
         </div>
     </header>
@@ -26,51 +66,59 @@
     <!-- Sekcja Główna (Hero) -->
     <section class="hero">
         <div class="container">
-            <h1>Organizujemy <span>Kursy</span></h1>
-            <p>Zdobądź pewne uprawnienia zawodowe i podnieś swoje kwalifikacje na rynku pracy. Zapewniamy profesjonalne szkolenia teoretyczne oraz praktyczne.</p>
-            <a href="tel:514182313" class="phone-cta">
-                📞 514 182 313
-            </a>
-            <a href="mailto:kursy@wiktom.pl?subject=Zapytanie%20o%20kurs" class="phone-cta email-cta" data-email="kursy@wiktom.pl" data-subject="Zapytanie o kurs">
-                ✉ kursy@wiktom.pl
-            </a>
+            <span class="hero-badge">Ośrodek Szkoleniowy w Lublińcu</span>
+            <h1>Profesjonalne <span>Kursy Zawodowe</span> i Prawo Jazdy</h1>
+            <p>Zdobądź pewne uprawnienia zawodowe i podnieś swoje kwalifikacje na rynku pracy. Zapewniamy profesjonalne szkolenia teoretyczne oraz praktyczne prowadzone przez doświadczonych instruktorów.</p>
+            <div class="hero-buttons">
+                <a href="tel:514182313" class="phone-cta">
+                    📞 514 182 313
+                </a>
+                <a href="mailto:kursy@wiktom.pl?subject=Zapytanie%20o%20kurs" class="phone-cta email-cta" data-email="kursy@wiktom.pl" data-subject="Zapytanie o kurs">
+                    ✉ kursy@wiktom.pl
+                </a>
+            </div>
         </div>
     </section>
 
     <!-- Sekcja Kursów -->
-    <section class="courses-section">
+    <section id="oferta" class="courses-section">
         <div class="container">
             <h2 class="section-title">Nasza Oferta Szkoleniowa</h2>
+            <p class="section-subtitle">Wybierz kurs dopasowany do swoich potrzeb zawodowych i zdobądź uprawnienia UDT, TDT lub państwowe prawo jazdy.</p>
             
             <div class="grid">
                 <!-- Karta 1: Wózki -->
                 <div class="card">
                     <div class="card-icon">🚜</div>
-                    <h3>Wózki Jezdniowe</h3>
+                    <h3>Wózki Jezdniowe (Widłowe)</h3>
+                    <p>Szkolenia na wózki jezdniowe, widłowe oraz wózki specjalizowane ze zmiennym wysięgiem (Manitou).</p>
                     <ul>
-                        <li>Wózki jezdniowe (widłowe)</li>
+                        <li>Wózki jezdniowe podnośnikowe</li>
                         <li>Wózki specjalizowane Manitou</li>
+                        <li>Egzamin państwowy / UDT</li>
                     </ul>
                 </div>
 
                 <!-- Karta 2: Żurawie i Podesty -->
                 <div class="card">
                     <div class="card-icon">🏗️</div>
-                    <h3>Żurawie i Podesty</h3>
+                    <h3>Żurawie i Podesty Ruchome</h3>
+                    <p>Uprawnienia operatora urządzeń transportu bliskiego (UDT). Kompleksowa teoria i praktyka.</p>
                     <ul>
-                        <li>Żurawie samojezdne</li>
+                        <li>Żurawie samojezdne i wieżowe</li>
                         <li>HDS (Hydrauliczny Dźwig Samochodowy)</li>
-                        <li>Podesty ruchome (zwyżki)</li>
+                        <li>Podesty ruchome (zwyżki, podnośniki nożycowe)</li>
                     </ul>
                 </div>
 
                 <!-- Karta 3: Maszyny Budowlane -->
                 <div class="card">
                     <div class="card-icon">🧱</div>
-                    <h3>Maszyny Budowlane</h3>
+                    <h3>Maszyny Budowlane i Drogowe</h3>
+                    <p>Kursy operatorów maszyn roboczych na uprawnienia państwowe (IMiGW).</p>
                     <ul>
-                        <li>Koparki</li>
-                        <li>Ładowarki</li>
+                        <li>Koparki jednonaczyniowe</li>
+                        <li>Ładowarki jednonaczyniowe</li>
                         <li>Koparko-ładowarki</li>
                     </ul>
                 </div>
@@ -78,38 +126,69 @@
                 <!-- Karta 4: Prawo Jazdy -->
                 <div class="card">
                     <div class="card-icon">🚗</div>
-                    <h3>Prawo Jazdy</h3>
+                    <h3>Kursy na Prawo Jazdy</h3>
+                    <p>Profesjonalne nauczanie jazdy pod okiem cierpliwych instruktorów. Wysoka zdawalność.</p>
                     <ul>
-                        <li>Kategoria <strong>B</strong></li>
-                        <li>Kategoria <strong>C</strong></li>
-                        <li>Kategoria <strong>CE</strong></li>
-                        <li>Kategoria <strong>T</strong></li>
+                        <li>Kategoria <strong>B</strong> (samochody osobowe)</li>
+                        <li>Kategoria <strong>C</strong> (samochody ciężarowe)</li>
+                        <li>Kategoria <strong>CE</strong> (ciężarówka z przyczepą)</li>
+                        <li>Kategoria <strong>T</strong> (ciągniki rolnicze)</li>
                     </ul>
                 </div>
 
                 <!-- Karta 5: Czas pracy / Tachografy -->
                 <div class="card">
                     <div class="card-icon">⏱️</div>
-                    <h3>Szkolenia Kierowców</h3>
+                    <h3>Szkolenia dla Kierowców</h3>
+                    <p>Specjalistyczne szkolenia uzupełniające dla kierowców zawodowych i przedsiębiorców transportowych.</p>
                     <ul>
                         <li>Czas pracy kierowców</li>
-                        <li>Obsługa tachografów</li>
+                        <li>Obsługa i użytkowanie tachografów cyfrowych</li>
                     </ul>
                 </div>
             </div>
         </div>
     </section>
 
+    <!-- Sekcja O nas -->
+    <section id="o-nas" class="about-section">
+        <div class="container about-flex">
+            <div class="about-text">
+                <h2>O Ośrodku Szkoleniowym WIKTOM</h2>
+                <p><strong>WIKTOM</strong> z siedzibą w Lublińcu to sprawdzony ośrodek szkoleniowy z wieloletnim doświadczeniem w branży edukacji zawodowej. Naszym celem jest przygotowanie kursantów do bezpiecznej i efektywnej pracy na stanowiskach wymagających specjalistycznych uprawnień.</p>
+                <p>Gwarantujemy wykwalifikowaną kadrę instruktorską, nowoczesny sprzęt szkoleniowy oraz indywidualne podejście do każdego uczestnika kursu.</p>
+                <ul class="about-list">
+                    <li>✓ Profesjonalna kadra instruktorów</li>
+                    <li>✓ Atrakcyjne ceny i dogodne terminy</li>
+                    <li>✓ Szkolenia dopasowane do wymogów UDT, TDT i IMBiGS</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
     <!-- Stopka i Kontakt -->
-    <footer>
+    <footer id="kontakt">
         <div class="container footer-content">
             <h2>Masz pytania? Chcesz zapisać się na kurs?</h2>
-            <p>Skontaktuj się z nami telefonicznie lub mailowo. Chętnie udzielimy wszelkich informacji.</p>
-            <a href="tel:514182313" class="footer-phone">TEL. 514 182 313</a>
-            <a href="mailto:kursy@wiktom.pl?subject=Zapytanie%20o%20kurs" class="footer-email" data-email="kursy@wiktom.pl" data-subject="Zapytanie o kurs">kursy@wiktom.pl</a>
+            <p>Skontaktuj się z nami telefonicznie lub mailowo, odwiedź nas w ośrodku w Lublińcu. Chętnie udzielimy wszelkich informacji.</p>
             
+            <div class="contact-boxes">
+                <div class="contact-box">
+                    <strong>📍 Adres</strong>
+                    <p>ul. Zwycięstwa 5<br>42-700 Lubliniec, Polska</p>
+                </div>
+                <div class="contact-box">
+                    <strong>📞 Telefon</strong>
+                    <p><a href="tel:514182313">514 182 313</a></p>
+                </div>
+                <div class="contact-box">
+                    <strong>✉ E-mail</strong>
+                    <p><a href="mailto:kursy@wiktom.pl?subject=Zapytanie%20o%20kurs" data-email="kursy@wiktom.pl" data-subject="Zapytanie o kurs">kursy@wiktom.pl</a></p>
+                </div>
+            </div>
+
             <div class="footer-note">
-                &copy; 2026 WIKTOM. Wszystkie prawa zastrzeżone. Organizacja kursów zawodowych.
+                &copy; 2026 WIKTOM Ośrodek Szkoleniowy. Wszelkie prawa zastrzeżone. Kursy zawodowe, wózki widłowe, prawo jazdy Lubliniec.
             </div>
         </div>
     </footer>
