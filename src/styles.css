@@ -116,11 +116,130 @@
     text-decoration: underline;
 }
 
+/* Enhancements for Subpages and Cards */
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card-footer-link {
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #edf2f7;
+}
+
+.btn-details {
+    display: inline-block;
+    color: var(--primary-color);
+    font-weight: 600;
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+}
+
+.btn-details:hover {
+    color: var(--accent-color);
+    transform: translateX(3px);
+}
+
+.sub-hero {
+    padding: 60px 0;
+}
+
+.content-section {
+    padding: 60px 0;
+    background-color: var(--bg-light);
+}
+
+.details-box {
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.details-box h2 {
+    color: var(--primary-color);
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.details-box h3 {
+    color: var(--primary-color);
+    font-size: 1.3rem;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+.details-box p {
+    color: #4a5568;
+    margin-bottom: 15px;
+    font-size: 1.05rem;
+}
+
+.check-list {
+    list-style: none;
+    margin: 20px 0;
+}
+
+.check-list li {
+    position: relative;
+    padding-left: 28px;
+    margin-bottom: 12px;
+    color: #4a5568;
+    font-size: 1.05rem;
+}
+
+.check-list li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: var(--accent-color);
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.cta-box-inline {
+    background: linear-gradient(135deg, var(--primary-color) 0%, #1a173b 100%);
+    color: white;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.cta-box-inline h3 {
+    color: white;
+    margin-top: 0;
+}
+
+.cta-box-inline p {
+    color: rgba(255,255,255,0.9);
+}
+
+.back-link {
+    color: var(--primary-color);
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.back-link:hover {
+    color: var(--accent-color);
+    text-decoration: underline;
+}
+
 @media (max-width: 768px) {
     .nav-links {
         display: none;
     }
     .contact-boxes {
         text-align: center;
+    }
+    .details-box {
+        padding: 20px;
     }
 }
